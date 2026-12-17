@@ -73,7 +73,7 @@ for (let s = 0; s < snow.length; s++) {
   bbomb.display();
   bbomb.move();
 }
- 
+ ``
 }
 //screens//
 function startscreen(){
